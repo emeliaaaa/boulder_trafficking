@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: rgb(255, 255, 255);
+}
+
+#scrolly {
+  display: flex;
+  align-items: flex-start;
+}
+
+#text {
+  font-family:'Courier New', Courier, monospace;
+  width: 45%;
+  padding: 40px;
+  /* adding padding to the top so i can scroll back to starting state? */
+  padding-top: 45vh;
+}
+
+.step {
+  margin-bottom: 300px;
+  padding: 20px;
+  margin-left: 60px;
+  background: #f4f4f4;
+  border-radius: 8px;
+}
+
+#graphic {
+  width: 55%;
+  position: sticky;
+  top: 20px;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.boulder {
+  color: crimson;
+}
+
+
+
+/*
+svg {
+    border: 1px solid black;
+}
+    */
